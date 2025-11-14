@@ -1,0 +1,45 @@
+import java.util.Scanner;
+
+public class GradeCalculator {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        // Input
+        System.out.print("Enter marks in Math: ");
+        int math = sc.nextInt();
+
+        System.out.print("Enter marks in Science: ");
+        int science = sc.nextInt();
+
+        System.out.print("Enter marks in English: ");
+        int english = sc.nextInt();
+
+        // Calculate average
+        double average = (math + science + english) / 3.0;
+
+        // Determine grade
+        char grade;
+        if (average >= 90) grade = 'A';
+        else if (average >= 75) grade = 'B';
+        else if (average >= 60) grade = 'C';
+        else if (average >= 40) grade = 'D';
+        else grade = 'F';
+
+        // Output
+        System.out.println("\n---- Result ----");
+        System.out.println("Average Marks: " + average);
+        System.out.println("Grade: " + grade);
+
+        sc.close();
+    }
+}
+-------------------
+Output:-
+Enter marks in Math: 85
+Enter marks in Science: 90
+Enter marks in English: 80
+
+---- Result ----
+Average Marks: 85.0
+Grade: B
